@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Staff Path — SDE2 → Staff Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="icon-btn" aria-label="Toggle menu">&#9776;</button>
+    <div class="brand">
+      <span class="logo">⌁</span>
+      <span class="brand-name">Staff Path</span>
+      <span class="brand-sub">SDE&nbsp;2&nbsp;→&nbsp;Staff Engineer</span>
+    </div>
+    <div class="topbar-right">
+      <input id="search" class="search" type="search" placeholder="Search topics…  (/)" autocomplete="off" />
+      <div class="overall">
+        <div class="overall-bar"><span id="overallFill"></span></div>
+        <span id="overallPct" class="overall-pct">0%</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Curriculum navigation"></aside>
+    <main id="content" class="content" tabindex="-1"></main>
+  </div>
+
+  <script src="curriculum.js"></script>
+  <script src="md.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
